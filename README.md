@@ -2,6 +2,8 @@
 license: mit
 library_name: transformers
 pipeline_tag: text-generation
+base_model:
+- meta-llama/Meta-Llama-3-8B
 ---
 # LLaDA-8B-Instruct
 
